@@ -18,6 +18,9 @@
 // Translation system
 const translations = {
   en: {
+    ui: {
+      loading: "Loading..."
+    },
     nav: {
       about: "About",
       education: "Education",
@@ -39,14 +42,20 @@ const translations = {
       projects: {
         title: "Projects & Certifications"
       },
+      skills: {
+        title: "Technical Arsenal",
+        subtitle: "Comprehensive toolkit for cybersecurity operations, threat detection, and security governance."
+      },
       contact: {
         title: "Get in Touch"
       }
     },
     hero: {
-      greeting: "Hello,",
+      welcome: "Welcome",
+      greeting: "Hi, I'm",
       introduction: "I'm",
       description: "Dedicated to fortifying digital infrastructures and advancing national resilience. I blend expertise in SOC operations and Security Research with my work in developing contextualize incident response and governance frameworks. Utilizing technical skills in Defensive Security and Security Research, I bridge the gap between real-time defense and strategic oversight to protect complex systems against evolving cyber risks.",
+      description_short: "Security Operations Analyst & Researcher.",
       contact: "Contact Me",
       projects: "View Projects",
       cv: "Download CV",
@@ -63,6 +72,20 @@ const translations = {
       bullet3: "Analyzed security incidents and drafted comprehensive remediation reports.",
       bullet4: "Automated security testing within CI/CD pipelines to enable DevSecOps practices."
     },
+    about: {
+      paragraph1: "I am a dedicated security operations analyst specializing in defensive security, incident response, and governance frameworks. My approach combines technical proficiency with strategic thinking to protect organizations from evolving cyber threats.",
+      paragraph2: "Currently pursuing advanced research in cybersecurity with a focus on incident response and governance & policy. I focus on developing comprehensive frameworks that bridge the gap between technical implementation and strategic governance.",
+      card1: {
+        title: "Research Focus",
+        subtitle: "National Security"
+      },
+      card2: {
+        title: "Technical Mindset",
+        subtitle: "Defensive Security"
+      },
+      mission: "To bridge the gap between technical security operations and institutional governance, ensuring critical infrastructures are resilient by design and secure by practice.",
+      status: "Research Active"
+    },
     research: {
       title: "OnGoing Research",
       status: "Current Research",
@@ -71,6 +94,8 @@ const translations = {
       tag1: "Incident Response",
       tag2: "Governance",
       tag3: "Design Science Research"
+      ,
+      tag4: "E-Government"
     },
     projects: {
       title: "Projects & Certifications",
@@ -85,10 +110,49 @@ const translations = {
         description: "Developed a Python-based network utility to demonstrate Man-in-the-Middle (MitM) attacks and test network resilience against spoofing.",
         viewSource: "View Source"
       }
+      ,
+      project3: {
+        title: "Packet Sniffer & Analyzer",
+        description: "Developed a custom network monitoring tool using Python and raw sockets to capture and dissect live TCP/IP traffic for real-time security analysis.",
+        bullet1: "Custom Protocol Dissection: Engineered a packet parser to decode Ethernet frames and IP/TCP headers extracting source/destination IPs, ports, and flags.",
+        bullet2: "Real-time Traffic Monitoring: Implemented a low-level socket interface to intercept live data streams for visibility into protocol communications.",
+        bullet3: "Anomaly Detection: Designed logic to identify suspicious patterns like port scanning or unusual traffic volume.",
+        bullet4: "Operational Security: Documented specifications for deploying the sniffer in a secure, monitored environment."
+      },
+      project4: {
+        title: "SOC Analysis 101",
+        description: "Executed end-to-end analysis of simulated enterprise breaches using a virtualized lab environment, reconstructing attack timelines from Email, Network, and Endpoint telemetry.",
+        bullet1: "Email & Traffic Analysis: Conducted malicious email header/content analysis and deep-packet inspection to identify C2 communication and exfiltration.",
+        bullet2: "Endpoint & EDR: Monitored system processes and used EDR tools to detect suspicious behaviors such as process injection and lateral movement.",
+        bullet3: "SIEM & Correlation: Aggregated logs into a SIEM to perform event correlation and detect multi-stage attacks.",
+        bullet4: "Forensics & Detection: Applied forensic methods to reconstruct timelines and developed detection rules."
+      }
+    },
+    projects_meta: {
+      certifications: "Certifications",
+      certifications_sub: "Validated skills by industry leaders."
+    },
+    skills: {
+      category1: {
+        title: "Security Domains",
+        items: ["SOC Operations", "Incident Response", "Threat Detection", "Governance & Policies", "Web Application Security", "Vulnerability Assessment", "Penetration Testing"]
+      },
+      category2: {
+        title: "Tools & Technologies",
+        items: ["Splunk", "Wazuh", "Microsoft Sentinel", "Wireshark", "tcpdump", "Metasploit", "Nmap", "Nessus"]
+      },
+      category3: {
+        title: "Frameworks & Standards",
+        items: ["NIST CSF", "ISO 27001", "ISO 27035", "MITRE ATT&CK", "OWASP Top 10", "GDPR"]
+      },
+      category4: {
+        title: "Programming & Systems",
+        items: ["Python", "Bash Scripting", "C/C++", "Java", "Linux Administration", "Docker"]
+      }
     },
     contact: {
       title: "Get in Touch",
-      subtitle: "Interested in collaboration or research ?",
+      subtitle: "Interested in collaboration, research, or security consulting?",
       contactInfo: "Contact Information",
       email: "Email",
       linkedin: "LinkedIn",
@@ -116,6 +180,9 @@ const translations = {
     }
   },
   fr: {
+    ui: {
+      loading: "Chargement..."
+    },
     nav: {
       about: "À propos",
       education: "Éducation",
@@ -156,7 +223,8 @@ const translations = {
         title: "Sécurité Défensive",
         subtitle: "Mentalité Technique"
       },
-      mission: "\"Sécuriser les infrastructures numériques contre les menaces évolutives grâce à la recherche proactive et aux stratégies défensives.\""
+      mission: "\"Sécuriser les infrastructures numériques contre les menaces évolutives grâce à la recherche proactive et aux stratégies défensives.\"",
+      status: "Recherche Active"
     },
     skills: {
       category1: {
@@ -186,6 +254,7 @@ const translations = {
     },
     hero: {
       greeting: "Bonjour,",
+      welcome: "Bienvenue",
       introduction: "Je suis",
       description: "Dédié au renforcement des infrastructures numériques et à l'avancement de la résilience nationale. Je combine une expertise en opérations SOC et recherche en sécurité avec mon travail dans le développement de réponses aux incidents contextualisées et de cadres de gouvernance. Utilisant des compétences techniques en sécurité défensive et recherche en sécurité, je comble le fossé entre la défense en temps réel et la supervision stratégique pour protéger les systèmes complexes contre les risques cyber évolutifs.",
       contact: "Me contacter",
@@ -210,21 +279,49 @@ const translations = {
       description: "Développement d'un cadre complet adapté aux infrastructures numériques nationales. Cette recherche utilise la méthodologie de recherche en sciences du design pour intégrer les normes internationales (NIST CSF, ISO 27001, ISO 27035) dans un modèle de gouvernance localisé pour une atténuation efficace des menaces.",
       tag1: "Réponse aux Incidents",
       tag2: "Gouvernance",
-      tag3: "Recherche en Sciences du Design"
+      tag3: "Recherche en Sciences du Design",
+      tag4: "E-Gouvernement"
     },
     projects: {
       title: "Projets & Certifications",
       subtitle: "Mise en œuvre pratique des concepts de sécurité et qualifications reconnues par l'industrie.",
       project1: {
-        title: "Test de Pénétration d'Applications Web",
-        description: "Audit de sécurité complet d'une application financière simulée identifiant les vulnérabilités critiques du Top 10 OWASP incluant l'injection SQL et le contrôle d'accès cassé.",
-        viewSource: "Voir le Code Source"
+        title: "Web App Penetration Testing",
+        description: "Audit de sécurité complet d'une application financière simulée identifiant les vulnérabilités critiques du OWASP Top 10, notamment SQL Injection et Broken Access Control.",
+        viewSource: "Voir le Code Source",
+        bullet1: "A01 - Broken Access Control : Exploitation de BOLA et IDOR pour accéder à des données non autorisées et rapports ; prise de contrôle de compte via contournement d'OTP par rétrogradation d'API (v3 → v2).",
+        bullet2: "A05 - Security Misconfiguration : Identification d'une exposition excessive de données et de méthodes HTTP dangereuses sur des endpoints publics ; simulation d'une perturbation de type Layer 7 DoS due à l'absence de limites de débit.",
+        bullet3: "Defense & Remediation : Proposition de mesures correctives telles que l'implémentation de Role-Based Access Control (RBAC) et la configuration de headers sécurisés pour renforcer la résilience organisationnelle."
       },
       project2: {
-        title: "Outil d'empoisonnement du Cache ARP",
-        description: "Développement d'un utilitaire réseau basé sur Python pour démontrer les attaques Man-in-the-Middle (MitM) et tester la résilience du réseau contre l'usurpation.",
-        viewSource: "Voir le Code Source"
+        title: "ARP Cache Poisoning Tool",
+        description: "Développement d'un utilitaire réseau basé sur Python pour démontrer des attaques Man-in-the-Middle (MitM) dans un environnement contrôlé et évaluer la résilience réseau.",
+        viewSource: "Voir le Code Source",
+        bullet1: "Adversary Simulation : Script utilisant Scapy pour injecter des réponses ARP falsifiées et empoisonner le cache ARP afin de rediriger le trafic dans un laboratoire contrôlé.",
+        bullet2: "Traffic Interception : Capture et analyse du trafic à l'aide de Wireshark pour démontrer l'écoute passive sur communications redirigées (usage défensif et pédagogique uniquement).",
+        bullet3: "Defense Implementation : Documentation de contre-mesures telles que Static ARP entries et configurations réseau durcies pour prévenir la manipulation dynamique du cache."
       }
+      ,
+      project3: {
+        title: "Packet Sniffer & Analyzer",
+        description: "Développement d'un outil de surveillance réseau personnalisé en Python utilisant des sockets bruts pour capturer et analyser le trafic TCP/IP en temps réel.",
+        bullet1: "Dissection de protocoles personnalisés : Conception d'un parseur de paquets pour décoder les trames Ethernet et en-têtes IP/TCP et extraire IP source/destination, ports et flags.",
+        bullet2: "Surveillance du trafic en temps réel : Interface socket bas-niveau pour intercepter les flux de données en direct et observer les communications protocolaires.",
+        bullet3: "Détection d'anomalies : Conception de règles pour identifier des comportements suspects comme le balayage de ports ou des volumes de trafic inhabituels.",
+        bullet4: "Sécurité opérationnelle : Documentation des spécifications de déploiement sécurisé du sniffer dans un environnement surveillé."
+      },
+      project4: {
+        title: "SOC Analysis 101",
+        description: "Analyse de bout en bout d'incidents simulés dans un laboratoire virtualisé, reconstitution des chronologies d'attaque à partir des télémetries Email, Réseau et Endpoint.",
+        bullet1: "Analyse Email & Trafic : Analyse des en-têtes et contenus malveillants et inspection approfondie des paquets pour identifier les communications C2 et l'exfiltration.",
+        bullet2: "Endpoint & EDR : Surveillance des processus et utilisation d'outils EDR pour détecter des comportements suspects comme l'injection de processus ou les mouvements latéraux.",
+        bullet3: "SIEM & Corrélation : Agrégation des logs dans un SIEM pour corréler les événements et détecter les attaques multi-étapes.",
+        bullet4: "Forensique & Détection : Application de méthodes forensiques pour reconstituer les timelines et création de règles de détection."
+      }
+    },
+    projects_meta: {
+      certifications: "Certifications",
+      certifications_sub: "Mise en œuvre pratique des concepts de sécurité et qualifications reconnues par l'industrie."
     },
     contact: {
       title: "Contactez-moi",
@@ -265,7 +362,7 @@ function toggleLanguage() {
   currentLang = currentLang === 'en' ? 'fr' : 'en';
   localStorage.setItem('language', currentLang);
   updateLanguage();
-  updateLanguageButtons();
+  updateLanguageSelects();
 }
 
 // Update all text content based on current language
@@ -312,11 +409,17 @@ function updateLanguage() {
   }
 }
 
-// Update language toggle buttons
+// Update language selects to reflect current language
+function updateLanguageSelects() {
+  const sel = document.getElementById('lang-select');
+  if (sel) sel.value = currentLang;
+  const selMob = document.getElementById('lang-select-mobile');
+  if (selMob) selMob.value = currentLang;
+}
+
+// Backwards-compatible alias
 function updateLanguageButtons() {
-  const langText = currentLang === 'en' ? 'FR' : 'EN';
-  document.getElementById('lang-text').textContent = langText;
-  document.getElementById('lang-text-mobile').textContent = langText;
+  updateLanguageSelects();
 }
 
 // Initialize language on page load
@@ -324,11 +427,30 @@ document.addEventListener('DOMContentLoaded', () => {
   try {
     console.log('DOMContentLoaded fired');
     updateLanguage();
-    updateLanguageButtons();
+    updateLanguageSelects();
 
-    // Add event listeners to language toggle buttons
-    document.getElementById('lang-toggle').addEventListener('click', toggleLanguage);
-    document.getElementById('lang-toggle-mobile').addEventListener('click', toggleLanguage);
+    // Language select listeners (desktop + mobile)
+    const langSelect = document.getElementById('lang-select');
+    if (langSelect) {
+      langSelect.value = currentLang;
+      langSelect.addEventListener('change', (e) => {
+        currentLang = e.target.value;
+        localStorage.setItem('language', currentLang);
+        updateLanguage();
+        updateLanguageSelects();
+      });
+    }
+
+    const langSelectMobile = document.getElementById('lang-select-mobile');
+    if (langSelectMobile) {
+      langSelectMobile.value = currentLang;
+      langSelectMobile.addEventListener('change', (e) => {
+        currentLang = e.target.value;
+        localStorage.setItem('language', currentLang);
+        updateLanguage();
+        updateLanguageSelects();
+      });
+    }
 
     // Theme toggle functionality
     const themeToggle = document.getElementById('theme-toggle');

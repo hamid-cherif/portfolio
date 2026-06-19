@@ -398,6 +398,40 @@
   position: absolute;
   top: 50%;
   left: 50%;
+}
+
+/* Language select styled as button */
+#lang-select,
+#lang-select-mobile {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 0.45rem 1.1rem 0.45rem 0.9rem;
+  border-radius: 0.5rem;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(16, 185, 129, 0.08);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23ffffff'%3E%3Cpath d='M6 8l4 4 4-4' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.6rem center;
+  background-size: 1rem 1rem;
+}
+
+/* Mobile select slightly larger */
+#lang-select-mobile {
+  padding: 0.5rem 1.2rem 0.5rem 0.9rem;
+}
+
+/* Focus state */
+#lang-select:focus,
+#lang-select-mobile:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.15);
+}
   width: 20px;
   height: 20px;
   margin: -10px 0 0 -10px;
